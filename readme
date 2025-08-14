@@ -1,0 +1,85 @@
+# Project Name
+
+## Description
+A new Flutter project.
+
+## Prerequisites
+
+Make sure you have the following installed on your system:
+
+1. **Python** (Recommended version: 3.9 or higher)
+2. **Flutter** (Follow the official Flutter installation guide)
+3. **Dart** (Comes with Flutter)
+4. **Git** (For version control)
+
+## Installation
+
+### 1. Install Python and Virtual Environment
+
+#### a. Download and Install Python
+
+1. Download Python from the official website: [Python Downloads](https://www.python.org/downloads/)
+2. Follow the installation instructions for your operating system.
+3. Ensure to check the box that says "Add Python to PATH" during installation.
+
+#### b. Create a Virtual Environment
+
+1. Open a terminal or command prompt.
+2. Navigate to your project directory:
+    ```bash
+    cd path/to/your/project
+    ```
+3. Create a virtual environment:
+    ```bash
+    python -m venv myenv
+    ```
+4. Activate the virtual environment:
+
+   - On Windows:
+     ```bash
+     myenv\Scripts\activate
+     ```
+
+   - On macOS/Linux:
+     ```bash
+     source myenv/bin/activate
+     ```
+
+#### c. Install Python Dependencies
+
+1. Install required Python packages by creating a `requirements.txt` file (if not already created) or using `pip`:
+    ```bash
+    pip install -r requirements.txt
+    ```
+
+### 2. Install Flutter
+
+1. Download and install Flutter from the official website: [Flutter Installation Guide](https://docs.flutter.dev/get-started/install).
+2. Follow the platform-specific installation instructions (macOS, Windows, Linux).
+3. Add Flutter to your system path:
+    ```bash
+    export PATH="$PATH:`flutter_sdk_path`/flutter/bin"
+    ```
+
+### 3. Install Flutter and Dart Plugins
+
+1. Install Flutter and Dart plugins for your IDE (VS Code or Android Studio).
+2. Open your IDE, go to extensions or plugins, and search for "Flutter" and "Dart" plugins. Install both.
+
+### 4. Get Flutter Packages
+
+1. Navigate to your Flutter project directory:
+    ```bash
+    cd path/to/your/project
+    ```
+2. Run the following command to install Flutter dependencies:
+    ```bash
+    flutter pub get
+    ```
+
+### 5. Install Project Dependencies
+
+To install all the required libraries specified in the `pubspec.yaml` file, run:
+
+```bash
+flutter pub get

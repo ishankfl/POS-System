@@ -1,0 +1,7 @@
+server/myenv
+client/.dart_tool
+client/web
+client/macos
+client/ios
+client/android
+client/windows
